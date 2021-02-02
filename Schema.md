@@ -2,7 +2,7 @@
 
 
 ## users
-| column name     | data type | details                   |
+|**column name**     | **data type** | **details**       |
 |-----------------|:---------:|---------------------------|
 | id              |  integer  | not null, primary key     |
 | username        |   string  | not null, indexed, unique |
@@ -17,7 +17,7 @@
 * index on session_token, unique: true
 
 ## likes
-| column name | data type | details                        |
+|**column name** | **data type** | **details**                    |
 |-------------|-----------|--------------------------------|
 | id          | integer   | not null, primary key          |
 | user_id     | integer   | not null, indexed, foreign key |
@@ -31,7 +31,7 @@
 * index on comment_id, unique: true
 
 ## comments
-| column name | data type | details                        |
+| **column name** | **data type** | **details**                        |
 |-------------|-----------|--------------------------------|
 | id          | integer   | not null, primary key          |
 | body        | text      | not null                       |
