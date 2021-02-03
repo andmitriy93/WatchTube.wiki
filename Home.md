@@ -4,4 +4,4 @@ Welcome to the Fullstack_Project_Youtube wiki!
 
 * [Schema](https://github.com/andmitriy93/Fullstack_Project_Youtube/wiki/Schema)
 
-* [sample state](https://github.com/andmitriy93/Fullstack_Project_Youtube/wiki/sample_state)
+* [Sample state](https://github.com/andmitriy93/Fullstack_Project_Youtube/wiki/sample_state)
