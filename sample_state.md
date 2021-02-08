@@ -23,6 +23,12 @@ entities: {
 
       }
     },
+    
+    likes: {
+      
+
+
+
     users: {
       11: {
         id: 11,
