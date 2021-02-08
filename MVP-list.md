@@ -16,7 +16,6 @@ movie trailers, live streams, video blogging etc.
 * Logged users can delete their own comments
 5. Likes/dislikes for videos
 * Logged in users can 'like' videos
-* Logged in users can also 'like' comments
 * The like count is displayed for each video
 6. Search Users/Videos/Channels
 * Users can search for a video through text search bar 
