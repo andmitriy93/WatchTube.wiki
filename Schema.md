@@ -42,3 +42,5 @@
 
 * author_id references users
 * index on author_id
+* index on video_id
+
