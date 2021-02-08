@@ -21,7 +21,6 @@
 + `DELETE /profiles/:profileId` - delete a user's profile
 
 ### `likes`
-+ `GET /likes` - returns all likes
 + `DELETE /likes/likeId` - dislike 
 
 ### `comments`
