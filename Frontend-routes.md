@@ -8,6 +8,8 @@
   + `SessionForm`
 + `/search`
   + `SearchShow`
++ `/watch/videoId`
+  + `videoShow`
 + `/yourAccount`
   + `AccountIndex`
 + `/manage`
