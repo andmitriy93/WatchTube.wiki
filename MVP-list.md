@@ -9,8 +9,8 @@ movie trailers, live streams, video blogging etc.
 * Users can use a demo login to try the site
 * Users can't use certain features without logging in
 3. Home page/Show page
-* Logged in users can see their saved videos
-* Logged user can choose category of the videos
+* On show page user can see each video
+* Index page/Home page for all videos
 4. Comments
 * Logged users can leave comments for a video
 * Logged users can delete their own comments
