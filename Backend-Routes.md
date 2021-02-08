@@ -10,14 +10,19 @@
 + `GET /users/:userId` - returns the related account
 + `DELETE /users/:userId` - delete account
 
+### video
++ `GET /videos` - index
++ `GET /videos/videoId` - show
+
 ### `session`
 + `POST /session` - log in
 + `DELETE /session` - log out
 
 ### `likes`
++ `POST /likes` - create a like
 + `DELETE /likes/likeId` - dislike 
 
 ### `comments`
-+ `POST /mylist` - add a movie to user profile's list
++ `POST /comments` - add a comment to the video
 + `GET /comments` - returns all comments that user left
 + `DELETE /comments/:commentId` - remove a user's comment
