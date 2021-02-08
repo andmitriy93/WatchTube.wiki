@@ -25,4 +25,5 @@
 ### `comments`
 + `POST /comments` - add a comment to the video
 + `GET /comments` - returns all comments that user left
++ `PATCH /comments/commentId` - update the comment
 + `DELETE /comments/:commentId` - remove a user's comment
