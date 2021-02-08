@@ -5,16 +5,22 @@ entities: {
         id: 1,
         body: "Cute kittens",
         authorId: 11,
+        videoId: 4,
+
       },
       2: {
         id: 2,
         body: "Cats better than dogs",
         authorId: 25,
+        videoId: 10,
+
       },
       3: {
         id: 3,
         body: "Dogs are the best!!!",
         authorId: 11,
+        videoId: 7,
+
       }
     },
     users: {
