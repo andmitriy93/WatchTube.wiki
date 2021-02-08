@@ -6,19 +6,13 @@
 
 ### `users`
 + `POST /users` - create account 
++ `PATCH /users/:userId` - updates the related user's profile
 + `GET /users/:userId` - returns the related account
 + `DELETE /users/:userId` - delete account
 
 ### `session`
 + `POST /session` - log in
 + `DELETE /session` - log out
-
-### `profiles`
-+ `POST /profiles` - create user's profile 
-+ `GET /profiles` - returns the user's profiles
-+ `GET /profiles/:profileId` - returns the related user's profile
-+ `PATCH /profiles/:profileId` - updates the related user's profile
-+ `DELETE /profiles/:profileId` - delete a user's profile
 
 ### `likes`
 + `DELETE /likes/likeId` - dislike 
