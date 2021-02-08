@@ -49,9 +49,8 @@
 | id              | integer       | not null, primary key          |
 | title           | text          | not null                       |
 | author_id       | integer       | not null, indexed, foreign key |
-| like_id         | integer       | not null, indexed, foreign key |
 | created_at      | datetime      | not null                       |
 | updated_at      | datetime      | not null                       |
 
 * index on author_id
-* index on like_id
+* index on title
