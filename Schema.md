@@ -17,17 +17,19 @@
 * index on session_token, unique: true
 
 ## likes
-|**column name** | **data type** | **details**                    |
+| column name | data type | details                        |
 |-------------|-----------|--------------------------------|
 | id          | integer   | not null, primary key          |
 | user_id     | integer   | not null, indexed, foreign key |
 | video_id    | integer   | not null, indexed, foreign key |
+| comment_id  | integer   | not null, indexed, foreign key |
 | created_at  | datetime  | not null                       |
 | updated_at  | datetime  | not null                       |
 
 * user_id references users
 * index on user_id, unique: true
 * index on video_id, unique: true
+* index on comment_id, unique: true
 
 ## comments
 | **column name** | **data type** | **details**                    |
